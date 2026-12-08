@@ -20,3 +20,21 @@ env/
 # Generated data
 data/*
 !data/.gitkeep
+# Generated data
+data/*.geojson
+data/*.geojson.state
+
+# Python environment
+learn_ds/
+
+# OS files
+.DS_Store
+# Generated data
+data/*.geojson
+data/*.geojson.state
+
+# Python environment
+learn_ds/
+
+# OS files
+.DS_Store
